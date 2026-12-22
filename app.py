@@ -1,1 +1,1 @@
-print{"thanmayi")
+print("thanmayi")
